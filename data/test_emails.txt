@@ -1,0 +1,19 @@
+TEST 1 - PHISHING:
+Sender: security@paypal.com
+Subject: I love you 
+Body: Dear user, Your PayPal account has been limited. 
+
+TEST 2 - LEGITIMATE:
+Sender: newsletter@amazon.com
+Subject: Your weekly deals
+Body: Check out this week's deals on Amazon. Visit us at https://www.amazon.com
+
+TEST 3 - PHISHING:
+Sender: alert@bankofamerica-secure.ml
+Subject: URGENT SECURITY ALERT!!!
+Body: We detected unusual activity. Confirm your identity immediately: http://194.23.45.67/boa/login
+
+TEST 4 - LEGITIMATE:
+Sender: support@github.com
+Subject: Security notification
+Body: A new device signed into your account. If this was you, no action needed. Review: https://github.com/settings/security

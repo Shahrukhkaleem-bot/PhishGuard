@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            text-align: center;
+            font-weight: bold;
+        }
+        .safe {
+            background: #00C851;
+            color: white;
+        }
+        .warning {
+            background: #ffbb33;
+            color: white;
+        }
+        .danger {
+            background: #ff4444;
+            color: white;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #5568d3;
+        }
+        #result {
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <h2>🛡️ PhishGuard</h2>
+    
+    <div id="current-url">
+        <strong>Current URL:</strong>
+        <div id="url-display" style="word-break: break-all; color: #666; font-size: 0.9em;"></div>
+    </div>
+
+    <button id="check-btn">Check This Page</button>
+
+    <div id="result"></div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

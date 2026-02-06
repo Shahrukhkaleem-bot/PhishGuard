@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Phishing Detection Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ PhishGuard</h1>
+            <p>Protect yourself from phishing attacks</p>
+        </header>
+
+        <div class="input-section">
+            <h2>Analyze Email</h2>
+            
+            <div class="form-group">
+                <label>Sender Email:</label>
+                <input type="email" id="sender" placeholder="support@example.com">
+            </div>
+
+            <div class="form-group">
+                <label>Subject:</label>
+                <input type="text" id="subject" placeholder="Email subject">
+            </div>
+
+            <div class="form-group">
+                <label>Email Body:</label>
+                <textarea id="body" rows="8" placeholder="Paste email content here..."></textarea>
+            </div>
+
+            <button onclick="analyzeEmail()" class="btn-primary">
+                Analyze Email
+            </button>
+        </div>
+
+        <div id="results" class="results-section" style="display: none;">
+            <h2>Analysis Results</h2>
+            
+            <div id="risk-badge" class="risk-badge"></div>
+            
+            <div class="issues-list">
+                <h3>⚠️ Issues Found:</h3>
+                <ul id="issues"></ul>
+            </div>
+
+            <div class="recommendations">
+                <h3>💡 Recommendations:</h3>
+                <ul id="recommendations"></ul>
+            </div>
+
+            <div class="urls-found">
+                <h3>🔗 URLs Found:</h3>
+                <ul id="urls"></ul>
+            </div>
+        </div>
+
+        <div class="quick-url-check">
+            <h2>Quick URL Check</h2>
+            <div class="url-input-group">
+                <input type="url" id="quick-url" placeholder="https://example.com">
+                <button onclick="checkURL()" class="btn-secondary">Check URL</button>
+            </div>
+            <div id="url-result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
